@@ -1,1 +1,1 @@
-{"name":"mern-task-manager","private":true,"scripts":{"install:all":"npm install --prefix server && npm install --prefix client","server":"npm run dev --prefix server","client":"npm run dev --prefix client"}}
+{"name":"task-api","version":"1.0.0","type":"module","scripts":{"dev":"node --watch index.js","start":"node index.js","test":"node --test"},"dependencies":{"express":"^4.21.2","mongoose":"^8.9.0","cors":"^2.8.5","dotenv":"^16.4.7"}}
