@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: valid task
+ok 1 - valid task
+  ---
+  duration_ms: 1.319155
+  type: 'test'
+  ...
+# Subtest: blank title
+ok 2 - blank title
+  ---
+  duration_ms: 0.324668
+  type: 'test'
+  ...
+# Subtest: long title
+ok 3 - long title
+  ---
+  duration_ms: 0.190737
+  type: 'test'
+  ...
+# Subtest: invalid completed
+ok 4 - invalid completed
+  ---
+  duration_ms: 4.486212
+  type: 'test'
+  ...
+# Subtest: missing body
+ok 5 - missing body
+  ---
+  duration_ms: 0.206977
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 165.645842
